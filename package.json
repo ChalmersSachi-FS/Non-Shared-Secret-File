@@ -1,0 +1,12 @@
+{
+  "name": "node-secrets-no-share",
+  "version": "1.0.0",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^16.6.1"
+  }
+}
